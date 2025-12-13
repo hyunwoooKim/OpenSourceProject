@@ -6,6 +6,10 @@
 악기별 볼륨 밸런스 조정(내 악기를 작게) / 박자에 맞는 메트로놈 재생이 포인트입니다.
 demucs 오픈소스를 통해 음원을 분리, librosa를 사용해 메트로놈 재생 분석 및 키/배속 변환을 지원합니다.
 
+!!가상환경 관련 파일:
+requirements.txt : conda list를 통해 만들었습니다. 하지만 테스트해보니 설치되지 않는 경우가 있어, sub_requirements.txt파일을 같이 첨부합니다.
+sub_requirements.txt: 아나콘다에서 pip install -r sub_requirements.txt로 패키지 설치 가능합니다.
+
 실행 방법:
 python main.py를 통해 실행하면 됩니다.
 이후는 GUI를 통해 조작할 수 있습니다.
