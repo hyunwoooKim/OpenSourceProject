@@ -1,0 +1,4 @@
+112.5
+0
+814592
+{"Master": 80, "Metro": 80, "Vocals": 80, "Drums": 80, "Bass": 80, "Guitar": 80, "Piano": 80, "Other": 80, "ai_beat": 18.471473922902494, "ai_bpm": 112.5}
