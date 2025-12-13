@@ -9,6 +9,9 @@ import copy
 import json
 import statistics
 
+ffmpeg_exe = os.path.abspath("ffmpeg.exe")
+os.environ["PATH"] = os.path.dirname(ffmpeg_exe) + os.pathsep + os.environ["PATH"]
+
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 
 import demucs.separate
