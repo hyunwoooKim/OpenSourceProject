@@ -591,7 +591,9 @@ class YoutubeDownloader(QThread):
     def run(self):
         # FFmpeg 확인
         ffmpeg_exe = os.path.abspath("ffmpeg.exe")
-        if not os.path.exists(ffmpeg_exe):
+        if os.path.exists(ffmpeg_exe):
+            os.environ["PATH"] = os.path.dirname(ffmpeg_path) + os.pathsep + os.environ["PATH"]
+        else:
             self.error.emit("오류: ffmpeg.exe 파일이 없습니다.\nmain.py와 같은 폴더에 넣어주세요.")
             return
 
