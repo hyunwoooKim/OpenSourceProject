@@ -1,5 +1,5 @@
  230717 김현우
-파이썬 버전은 3.10.19입니다.
+파이썬 버전은 3.10입니다.
 
 프로젝트에 대한 간단한 설명 : 
 원하는 음악에 음원 분리 및 메트로놈 재생을 지원하여 곡을 연습할 수 있도록 합니다.(악기 및 보컬 연습)
@@ -7,17 +7,17 @@
 demucs 오픈소스를 통해 음원을 분리, librosa를 사용해 메트로놈 재생 분석 및 키/배속 변환을 지원합니다.
 
 !!가상환경 관련 파일:
-requirements.txt : conda list를 통해 만들었습니다. 하지만 테스트해보니 설치되지 않는 경우가 있어, sub_requirements.txt파일을 같이 첨부합니다.
-sub_requirements.txt: 아나콘다에서 pip install -r sub_requirements.txt로 패키지 설치 가능합니다.
+requirements.txt : conda list를 통해 만들었습니다. 하지만 테스트해보니 잘 설치되지 않는 경우가 있어, environment.yml 파일을 같이 첨부합니다.
+environment.yml: 아나콘다에서 conda env create -f environment.yml 명령어를 통해 practicemusic 가상환경을 만들 수 있습니다.
+(여러 번 시도해봤지만 environment.yml이 제일 잘 작동합니다.)
+
+!주의사항! : 다른 환경에서 테스트를 해보니, ffmpeg에 의한 오류가 많이 발생합니다.(개발환경에서는 잘 작동하지만...)
+이런 이유로 테스트가 불가능해지는 문제가 생겨서, drowning을 [1. 음악 분석하기]까지만 하여 넣어두었습니다.
+음악 분석하기가 오류로 인해 불가할 경우 "저장된 프로젝트 열기"를 통해 drowning_WOODZ를 선택하여 진행해주세요. 감사합니다.
 
 실행 방법:
 python main.py를 통해 실행하면 됩니다.
 이후는 GUI를 통해 조작할 수 있습니다.
-
-유튜브 링크 or 음악 파일 준비
--예시로 WOODZ - Drowning의 링크를 첨부합니다. 원활한 테스트를 위해 이 곡을 추천드립니다.
-https://www.youtube.com/watch?v=v39uoOIoOhI
-
 
 1. 음악 분석하기
 - 유튜브로 분석하기 버튼을 누르고, 링크와 프로젝트 이름을 입력합니다.
