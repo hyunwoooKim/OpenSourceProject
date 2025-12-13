@@ -1,0 +1,56 @@
+# Open Source Licenses
+
+
+This application uses the following open source libraries and tools.
+We would like to thank the developers and contributors of these projects.
+
+1. PyQt6
+- License: GPL v3
+-  Website : https://www.riverbankcomputing.com/software/pyqt/
+-  Copyright : © Riverbank Computing Limited
+
+2. Demucs (Music Source Separation)
+-  License : MIT License
+-  Website : https://github.com/facebookresearch/demucs
+-  Copyright : © Meta Platforms, Inc. and affiliates.
+
+3. Librosa (Audio Analysis)
+-  License : ISC License
+-  Website : https://librosa.org/
+-  Copyright : © 2013–2023, Librosa development team.
+
+4. NumPy
+-  License : BSD 3-Clause "New" or "Revised" License
+-  Website : https://numpy.org/
+-  Copyright : © 2005-2023, NumPy Developers.
+
+5. python-sounddevice
+-  License : MIT License
+-  Website : https://python-sounddevice.readthedocs.io/
+-  Copyright : © 2015-2021 Matthias Geier
+
+6. PySoundFile
+-  License : MIT License
+-  Website : https://pysoundfile.readthedocs.io/
+-  Copyright : © 2013, Bastian Bechtold
+
+7. PyTorch
+-  License : BSD-style license
+-  Website : https://pytorch.org/
+-  Copyright : © Facebook, Inc
+
+8. yt-dlp
+-  License : The Unlicense (Public Domain)
+-  Website : https://github.com/yt-dlp/yt-dlp
+
+9. FFmpeg
+This software uses libraries from the FFmpeg project under the LGPLv2.1.
+-  License : LGPL v2.1+
+-  Website : https://ffmpeg.org/
+-  Note : FFmpeg is an external executable not linked directly into the binary.
+
+Python
+This software is built using the Python programming language.
+-  License : PSF License (Python Software Foundation License)
+-  Website : https://www.python.org/
+-  Copyright : © 2001-2023 Python Software Foundation.
